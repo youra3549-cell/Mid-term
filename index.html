@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Vaansh Kumar - Resume</title>
+  <!-- Google Fonts for better typography -->
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600&family=Roboto+Slab:wght@700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --primary: #0a192f;
+      --accent: #64ffda;
+      --bg: #f9fafb;
+      --white: #fff;
+      --dark: #232931;
+      --muted: #dee2e6;
+      --heading: #1e3c56;
+    }
+    html {
+      scroll-behavior: smooth;
+    }
+    body {
+      font-family: 'Montserrat', Arial, sans-serif;
+      background: var(--bg);
+      color: var(--dark);
+      margin: 0;
+      padding: 0;
+      line-height: 1.6;
+    }
+    header {
+      background: var(--primary);
+      color: var(--white);
+      padding: 2.2rem 0 1rem 0;
+      text-align: center;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+    header h1 {
+      font-family: 'Roboto Slab', serif;
+      margin: 0;
+      font-size: 2.3rem;
+      letter-spacing: 1px;
+      color: var(--accent);
+    }
+    nav {
+      margin: 1.5rem 0 0.5rem 0;
+    }
+    nav a {
+      color: var(--accent);
+      font-weight: 600;
+      text-decoration: none;
+      padding: 0.7rem 1.3rem;
+      border-radius: 30px;
+      transition: background 0.2s;
+    }
+    nav a:hover {
+      background: var(--accent);
+      color: var(--primary);
+    }
+    main {
+      max-width: 850px;
+      margin: 2.5rem auto;
+      background: var(--white);
+      border-radius: 15px;
+      box-shadow: 0 3px 20px 0 rgb(10 25 47 / 0.13);
+      padding: 2.5rem 2rem;
+    }
+    section {
+      margin-bottom: 2.2rem;
+      padding-top: 70px;
+      margin-top: -60px;
+    }
+    h2 {
+      color: var(--heading);
+      margin-top: 0;
+      font-family: 'Roboto Slab', serif;
+      font-size: 1.55rem;
+      border-left: 4px solid var(--accent);
+      padding-left: 0.6rem;
+      margin-bottom: 1.1rem;
+    }
+    .summary {
+      font-size: 1.07rem;
+      margin-bottom: 0.7rem;
+      font-style: italic;
+      color: var(--primary);
+    }
+    .exp, .edu {
+      background: var(--muted);
+      border-radius: 9px;
+      padding: 1.1rem 1.3rem;
+      margin-bottom: 1.2rem;
+      box-shadow: 0 2px 4px 0 rgb(10 25 47 / 0.08);
+      position: relative;
+    }
+    .exp h3, .edu h3 {
+      margin: 0 0 0.25rem 0;
+      font-size: 1.1rem;
+      color: var(--primary);
+    }
+    .exp .timespan, .edu .timespan {
+      float: right;
+      color: #909399;
+      font-size: 0.98rem;
+    }
+    .skills-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.7rem;
+      margin-top: 1rem;
+    }
+    .skill-badge {
+      background: var(--accent);
+      color: var(--primary);
+      font-weight: 600;
+      padding: 0.4rem 1rem;
+      border-radius: 25px;
+      font-size: 0.97rem;
+      margin-bottom: 0.4rem;
+      display: inline-block;
+    }
+    #contact p {
+        text-align: center;
+        font-size: 1.1rem;
+        font-weight: 600;
+    }
+    footer {
+      text-align: center;
+      background: var(--primary);
+      color: var(--accent);
+      font-size: 1rem;
+      padding: 1.25rem 0 1.7rem 0;
+    }
+    @media (max-width: 600px) {
+      main { padding: 1.2rem 0.5rem; }
+      header h1 { font-size: 1.5rem; }
+      h2 { font-size: 1.1rem; }
+      .exp .timespan, .edu .timespan {
+        display: block;
+        float: none;
+        margin-top: 0.5rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Vaansh Kumar</h1>
+    <div>New Delhi, Delhi, India</div>
+    <nav>
+      <a href="#summary">Summary</a>
+      <a href="#experience">Experience</a>
+      <a href="#education">Education</a>
+      <a href="#skills">Skills</a>
+      <a href="#contact">Contact</a>
+      <a href="https://linkedin.com/in/vaansh-kumar-" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="summary">
+      <h2>Professional Summary</h2>
+      <p class="summary">I am a passionate cybersecurity enthusiast eager to build my career in the field. Hands-on exposure through bug bounty programs (Bugcrowd, HackerOne), practical certifications, and a strong desire to learn drive me to seek real-world corporate experience as an intern — to continually grow my skillset and learn from industry mentors.</p>
+    </section>
+
+    <section id="experience">
+      <h2>Experience</h2>
+      <div class="exp">
+        <h3>Security Researcher <span class="timespan">HackerOne | May 2021 – Present</span></h3>
+        <ul>
+          <li>Engaged in freelance bug hunting and responsible vulnerability disclosure.</li>
+          <li>Practiced reporting and responsible disclosure via platforms such as HackerOne & Bugcrowd.</li>
+          <li>Earned recognition and certificates for diligence and success in finding issues.</li>
+        </ul>
+      </div>
+      <div class="exp">
+        <h3>Fundraiser <span class="timespan">Muskurahat Foundation | Jul 2021 – Aug 2021</span></h3>
+        <ul>
+          <li>Organized and executed successful fundraising campaigns during internship period.</li>
+          <li>Developed teamwork, communication, and project execution skills.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="education">
+      <h2>Education</h2>
+      <div class="edu">
+        <h3>Springdales School, Pusa Road <span class="timespan">2021–2023</span></h3>
+      </div>
+      <div class="edu">
+        <h3>Mount Saint Mary's School CBSE <span class="timespan">2010–2021</span></h3>
+      </div>
+    </section>
+
+    <section id="skills">
+      <h2>Skills</h2>
+      <div class="skills-list">
+        <div class="skill-badge">Microsoft Azure Cloud Security</div>
+        <div class="skill-badge">Ethical Hacking</div>
+        <div class="skill-badge">Cybersecurity</div>
+        <div class="skill-badge">Python</div>
+        <div class="skill-badge">English</div>
+        <div class="skill-badge">Hindi</div>
+        <div class="skill-badge">Effective Communication</div>
+        <div class="skill-badge">Kali Linux</div>
+        <div class="skill-badge">Teamwork</div>
+        <div class="skill-badge">Ubuntu</div>
+      </div>
+    </section>
+
+    <section id="contact">
+        <h2>Contact Me</h2>
+        <p>You can reach me via email at: <strong>vansh@hotmail.com</strong></p>
+    </section>
+  </main>
+
+  <footer>
+    &copy; 2025 Vaansh Kumar. All rights reserved.
+  </footer>
+</body>
+</html>
